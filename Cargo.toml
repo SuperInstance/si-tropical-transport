@@ -1,0 +1,6 @@
+[package]
+name = "si-tropical-transport"
+version = "0.1.0"
+edition = "2021"
+description = "Tropical geometry meets optimal transport — min-plus algebra over Wasserstein distances for fleet rebalancing"
+license = "MIT"
